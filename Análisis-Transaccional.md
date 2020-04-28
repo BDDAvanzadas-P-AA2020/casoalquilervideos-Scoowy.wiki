@@ -39,18 +39,25 @@ _Ordenado de A-Z por el nombre de la transacción_
 ---
 
 ## Matriz cruzada transacciones/relaciones
-| Transacción                                                                   | Actor | Alquileres | Director | Ejemplar | Participantes | Pelicula | Socio | # tablas x transacción |
-|-------------------------------------------------------------------------------|:-----:|:----------:|:--------:|:--------:|:-------------:|:--------:|:-----:|------------------------|
-| Administrar clientes                                                          |       |            |          |          |               |          |   X   |                        |
-| Administrar ejemplares                                                        |       |            |          |     X    |               |          |       |                        |
-| Administrar videos                                                            |   X   |            |     X    |     X    |       X       |     X    |       |                        |
-| Listar el numero de ejemplares  por cada película                             |       |            |          |     X    |               |     X    |       |                        |
-| Listar información de videos  disponibles incluido el género                  |       |      X     |          |     X    |               |     X    |       |                        |
-| Listar películas de un director                                               |       |            |     X    |          |               |     X    |       |                        |
-| Listar películas en las que  participe un actor                               |   X   |            |          |          |       X       |     X    |       |                        |
-| Mostrar la información de una  película incluido el director y actores        |   X   |            |     X    |          |       X       |     X    |       |                        |
-| Numero de películas dirigidas  por un director                                |       |            |     X    |          |               |     X    |       |                        |
-| Registrar alquiler de video                                                   |       |      X     |          |     X    |               |     X    |   X   |                        |
-| Registrar devolución de video                                                 |       |      X     |          |     X    |               |     X    |   X   |                        |
-| Reporte de alquiler de videos  por cada mes, ordenados por  fecha de alquiler |       |      X     |          |     X    |               |     X    |   X   |                        |
-| # transacciones x tabla                                                       |       |            |          |          |               |          |       |                        |
+| Tran. | Actor | Alquileres | Director | Ejemplar | Participantes | Pelicula | Socio | # tablas x tran. |
+|:---------------:|:-----:|:----------:|:--------:|:--------:|:-------------:|:--------:|:-----:|:----------------:|
+| A |  |  |  |  |  |  | X | 1 |
+| B |  |  |  | X |  |  |  | 1 |
+| C | X |  | X | X | X | X |  | **5** |
+| D |  |  |  | X |  | X |  | 2 |
+| E |  | X |  | X |  | X |  | 3 |
+| F |  |  | X |  |  | X |  | 2 |
+| G | X |  |  |  | X | X |  | 3 |
+| H | X |  | X |  | X | X |  | **4** |
+| I |  |  | X |  |  | X |  | 2 |
+| J |  | X |  | X |  | X | X | **4** |
+| K |  | X |  | X |  | X | X | **4** |
+| L |  | X |  | X |  | X | X | **4** |
+| **# tran. x tabla** | 3 | 4 | 4 | **7** | 3 | **10** | 4 |  |
+
+_Los valores más altos están marcados en negrita_
+
+### Tablas críticas
+Gracias a la matriz cruzada se determina que las tablas críticas son:
+* Ejemplar
+* Pelicula
