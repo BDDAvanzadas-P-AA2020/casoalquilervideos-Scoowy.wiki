@@ -1,6 +1,6 @@
 # Caso de estudio
 Alquiler de videos
-![Modelo relacional](https://mega.nz/file/8gYTxKhI)
+![Modelo relacional](https://github.com/BDDAvanzadas-P-AA2020/casoalquilervideos-Scoowy/blob/master/Modelo%20Rel.jpg)
 
 # Hardware
 Data Storage de 24 Discos
