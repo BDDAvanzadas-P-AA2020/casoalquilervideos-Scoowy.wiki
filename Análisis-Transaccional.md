@@ -8,6 +8,10 @@ Para el problema considere al menos las siguientes transacciones (puede incluir 
 * F. Listar información de videos disponibles incluido el género
 
 # Tabla
+---
+_Falta por terminar_
+---
+---
 
 | Transacción                                                      | Actor | Alquileres | Director | Ejemplar | Participantes | Pelicula | Socio |
 |------------------------------------------------------------------|-------|------------|----------|----------|---------------|----------|-------|
