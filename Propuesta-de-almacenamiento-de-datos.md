@@ -1,5 +1,6 @@
 # Caso de estudio
 Alquiler de videos
+![Modelo relacional](https://drive.google.com/open?id=1_4VUfHeiCrb8nEbxYJqq_5tC-XrT99SO)
 
 # Hardware
 Data Storage de 24 Discos
