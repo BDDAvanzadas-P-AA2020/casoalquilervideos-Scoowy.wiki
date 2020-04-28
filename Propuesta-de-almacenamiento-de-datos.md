@@ -1,5 +1,5 @@
 # Caso de estudio
-Alquiler de videos
+## Alquiler de videos
 ![Modelo relacional](https://github.com/BDDAvanzadas-P-AA2020/casoalquilervideos-Scoowy/blob/master/Modelo%20Rel.jpg)
 
 # Hardware
