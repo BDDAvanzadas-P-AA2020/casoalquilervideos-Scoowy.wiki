@@ -1,43 +1,48 @@
 # Tarea
 Para el problema considere al menos las siguientes transacciones (puede incluir otras):
 ### Transacciones de la tarea
-* A. Administrar Clientes
-* B. Administrar Videos
-* C. Registrar alquiler de video
-* D. Registrar devolución de video
-* E. Reporte de alquiler de videos por cada mes, ordenados por fecha de alquiler
-* F. Listar información de videos disponibles incluido el género
+* Administrar Clientes
+* Administrar Videos
+* Registrar alquiler de video
+* Registrar devolución de video
+* Reporte de alquiler de videos por cada mes, ordenados por fecha de alquiler
+* Listar información de videos disponibles incluido el género
 
 ### Transacciones añadidas
-* G. Listar películas en las que participe un actor
-* H. Listar películas de un director
-* I. Listar el numero de ejemplares por cada película
-* J. Numero de películas dirigidas por un director
-* K. Mostrar la información de una película incluido el director
+* Administrar ejemplares
+* Listar películas en las que participe un actor
+* Listar películas de un director
+* Listar el numero de ejemplares por cada película
+* Numero de películas dirigidas por un director
+* Mostrar la información de una película incluido el director y actores
 
 # Tablas
 ## Transacciones
+
 | ID | Transacción                                                                   | Tipo          |
-|----|-------------------------------------------------------------------------------|---------------|
-| A  | Administrar Clientes                                                          | Actualización |
-| B  | Administrar Videos                                                            | Actualización |
-| C  | Registrar alquiler de video                                                   | Actualización |
-| D  | Registrar devolución de video                                                 | Actualización |
-| E  | Reporte de alquiler de videos  por cada mes, ordenados por  fecha de alquiler | Consulta      |
-| F  | Listar información de videos  disponibles incluido el género                  | Consulta      |
-| G  | Listar películas en las que  participe un actor                               | Consulta      |
-| H  | Listar películas de un director                                               | Consulta      |
-| I  | Listar el numero de ejemplares  por cada película                             | Consulta      |
-| J  | Numero de películas dirigidas  por un director                                | Consulta      |
-| K  | Mostrar la información de una  película incluido el director                  | Consulta      |
-  
+|:--:|-------------------------------------------------------------------------------|---------------|
+|  A | Administrar clientes                                                          | Actualización |
+|  B | Administrar ejemplares                                                        | Actualización |
+|  C | Administrar videos                                                            | Actualización |
+|  D | Listar el numero de ejemplares  por cada película                             | Consulta      |
+|  E | Listar información de videos  disponibles incluido el género                  | Consulta      |
+|  F | Listar películas de un director                                               | Consulta      |
+|  G | Listar películas en las que  participe un actor                               | Consulta      |
+|  H | Mostrar la información de una  película incluido el director y actores        | Consulta      |
+|  I | Numero de películas dirigidas  por un director                                | Consulta      |
+|  J | Registrar alquiler de video                                                   | Actualización |
+|  K | Registrar devolución de video                                                 | Actualización |
+|  L | Reporte de alquiler de videos  por cada mes, ordenados por  fecha de alquiler | Consulta      |
+
+_Ordenado de A-Z por el nombre de la transacción_
+
 ---
 
 ## Matriz cruzada transacciones/relaciones
 | Transacción                                                                   | Actor | Alquileres | Director | Ejemplar | Participantes | Pelicula | Socio | Nro. Tablas por transacción |
-|-------------------------------------------------------------------------------|-------|------------|----------|----------|---------------|----------|-------|-----------------------------|
-| Administrar Clientes                                                          |       |            |          |          |               |          |       |                             |
-| Administrar Videos                                                            |       |            |          |          |               |          |       |                             |
+|-------------------------------------------------------------------------------|:-----:|:----------:|:--------:|:--------:|:-------------:|:--------:|:-----:|:---------------------------:|
+| Administrar Clientes                                                          |   X   |            |          |          |               |          |       |                             |
+| Administrar Videos                                                            |   x   |            |          |          |               |          |       |                             |
 | Registrar alquiler de video                                                   |       |            |          |          |               |          |       |                             |
 | Registrar devolución de video                                                 |       |            |          |          |               |          |       |                             |
 | Reporte de alquiler de videos  por cada mes, ordenados por  fecha de alquiler |       |            |          |          |               |          |       |                             |
