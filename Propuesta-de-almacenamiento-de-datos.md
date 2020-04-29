@@ -20,10 +20,14 @@ Data Storage de 24 Discos
 | 1 | _Respaldo_ |
 
 ## Justificación
-Teniendo en cuenta que se puede tener un número elevado de películas se decidió poner la tabla `Pelicula` en un disco único, junto a las tablas de `Director`, `Participantes` y  `Actor` que complementan la información de la película.  
+_Distribución tomando en cuenta el [Análisis transaccional](https://github.com/BDDAvanzadas-P-AA2020/casoalquilervideos-Scoowy/wiki/An%C3%A1lisis-Transaccional#matriz-cruzada-transaccionesrelaciones)_  
+  
+Teniendo en cuenta las tablas criticas `Pelicula` y `Ejemplar`, se decidió asignarles un disco único a cada tabla, para una mayor velocidad de acceso a la edición y lectura de los datos.  
+
+Así mismo en muchas de las transacciones realizadas sobre la tabla `Pelicula`, estan relacionadas con las tablas de `Director`, `Participantes` y `Actor`, por consecuencia decidí incluir estas tablas dentro del mismo disco donde se encuentra la tabla `Pelicula`.  
   
 Otro disco que contenga toda la tabla de `Socio`, al no conocer el numero exacto de clientes que pueda tener el local se decidió darle todo el espacio de un disco.  
   
-Así mismo las tablas `Alquiler` y `Ejemplar` se almacenan en discos propios por separado.
+La tabla `Alquiler` se guarda en un disco aparte por motivos similares a la tabla `Socio`, no se conoce el numero máximo de alquileres que se realizaran en el local.
 
 
